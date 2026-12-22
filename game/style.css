@@ -1,0 +1,32 @@
+/* The Night Archivist: the room fills the window, letterboxed on the archive's own dark teal. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0a1418;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(1200px 600px at 50% 38%, #16303a 0%, #0a1418 62%);
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .65);
+}
+/* Read aloud, never shown: the line screen readers announce when the room changes. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
